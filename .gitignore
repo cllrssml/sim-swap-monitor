@@ -1,0 +1,22 @@
+# --- Operational data & PII (SIM MSISDNs, IMEIs, ICCIDs, cost dumps) ---
+raw/
+state/
+outbox/
+
+# --- Your real, curated TAC table (ship only tac_models.example.json) ---
+tac_models.json
+
+# --- Secrets (creds live in ~/.config/*, never in the repo) ---
+*.env
+*.creds
+*secret*
+*token*
+*.pem
+credentials*
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/

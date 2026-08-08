@@ -1,0 +1,24 @@
+{
+  "_note": "TAC (first 8 digits of an IMEI) -> device model/class. Recognised classes (camera-modem|router|handset) file swaps as routine (priority 100); anything else or absent files as review (priority 300). Copy this file to tac_models.json and fill it with the TACs your own fleet uses.",
+  "_how_to_find_tacs": "For each device you trust, take the IMEI it reports to SIMcontrol, keep the first 8 digits (that is the TAC = model identifier, shared by every unit of that model), and add an entry here classifying it. Unknown TACs safely fall through to review.",
+  "35123456": {
+    "model": "Example trail-camera LTE modem",
+    "class": "camera-modem",
+    "evidence": "EXAMPLE ONLY. Replace with your own: e.g. this TAC belongs to the LTE trail cameras deployed across the reserve; SIMs on it carry camera-like data volumes and camera tags."
+  },
+  "86123456": {
+    "model": "Example 4G router",
+    "class": "router",
+    "evidence": "EXAMPLE ONLY. A recognised router model -> a SIM landing here is routine (staff hotspot / gateway)."
+  },
+  "35222222": {
+    "model": "Example handset",
+    "class": "handset",
+    "evidence": "EXAMPLE ONLY. A known staff handset model."
+  },
+  "86999999": {
+    "model": "Seen but not yet identified",
+    "class": "unknown",
+    "evidence": "EXAMPLE ONLY. TAC observed on the fleet but the device class is not confirmed -> stays at review priority until curated."
+  }
+}
